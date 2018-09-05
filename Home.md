@@ -19,3 +19,9 @@ Another possibility of running AutoTube from Matlab is to use the guide command 
 
 1. Type guide AutoTube.fig in the Matlab Command Window as shown in the Figure below:
 [[https://github.com/autotubularity/autotube/blob/master/doc/manual/figs/github-run-picture4.png|alt=Install Step 4]]
+
+2. The AutoTube.fig GUI is opened. Click next into the Run green button:
+[[https://github.com/autotubularity/autotube/blob/master/doc/manual/figs/github-run-picture5.png|alt=Install Step 5]]
+
+3. The AutoTube GUI is opened and is ready to use.
+[[https://github.com/autotubularity/autotube/blob/master/doc/manual/figs/github-run-picture6.png|alt=Install Step 6]]
