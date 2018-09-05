@@ -1,3 +1,7 @@
 To allow for AutoTube to be extended or updated we are also providing its source code, which can also be used to run the software directly from the Matlab Console.
 
-To run AutoTube from the source code, you have to download the Autotube.zip file from the link and store it locally. After uncompressing the file, three directories will be extracted:
+To run AutoTube from the source code, you have to download the source code from this repository and store it locally or, otherwise, clone the git repository. After uncompressing/cloning the repository, three directories will be extracted:
+
+
+
+The code directory contains the image processing functions to analyse the images. The gui directory contains the AutoTube graphical interface. Finally, the libs directory contains third-party libraries used by AutoTube. To run AutoTube directly from Matlab, double-click on the AutoTube.m file contained inside the gui directory. Then follow the next steps:
