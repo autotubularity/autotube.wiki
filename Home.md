@@ -11,3 +11,11 @@ The code directory contains the image processing functions to analyse the images
 
 1. Once Matlab is opened, click on the Run green button on the Editor Toolbox (as shown in the red rectangle in the Figure below):
 [[https://github.com/autotubularity/autotube/blob/master/doc/manual/figs/github-run-picture2.png|alt=Install Step 2]]
+
+2. After clicking on the Run button, the AutoTube GUI is opened and is ready to use. You should get the same Figure below:
+[[https://github.com/autotubularity/autotube/blob/master/doc/manual/figs/github-run-picture3.png|alt=Install Step 3]]
+
+Another possibility of running AutoTube from Matlab is to use the guide command from the Matlab Console. To do so, follow the next steps:
+
+1. Type guide AutoTube.fig in the Matlab Command Window as shown in the Figure below:
+[[https://github.com/autotubularity/autotube/blob/master/doc/manual/figs/github-run-picture4.png|alt=Install Step 4]]
