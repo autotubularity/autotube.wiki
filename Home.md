@@ -1,4 +1,4 @@
-Welcome to the autotube wiki!
+# Welcome to the autotube wiki!
 
 To allow for AutoTube to be extended or updated we are also providing its source code, which can also be used to run the software directly from the Matlab Console.
 
