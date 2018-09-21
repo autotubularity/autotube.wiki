@@ -2,6 +2,7 @@ In this manual, we describe the necessary steps that the User needs to follow to
 
 Step 1: Click on the “Select Folder” button to locate the directory containing the (*.TIF, *.JPEG, *.PNG) files of your experiments. You should select the top directory containing the images. After that, click “Enter”. You’ll next see that the list of image filenames gets displayed.
 
+
 Step 2: Microscope Setting parameters. These parameters are related to the microscope and are used to convert distances from pixels to um. 
 There are five main parameters: 
 * Object Magnification: this is the power of the microscope objective. Example values are: 10x, 20x, and 40x.
@@ -10,12 +11,14 @@ There are five main parameters:
 * Camera Pixel Size (CCD): linear size in um of a physical pixel (assumed to be square) in the CCD chip of the camera used. Typical values are in the range 0.5 - 16 um.
 * Binning: combines pixels in the camera to one single pixel in the acquired image - typically used under low light conditions. The common options are 1 (1X1), 2 (2X2), or 4 (4x4). Set this value to 1 as default and it represents that each pixel in the camera is mapped to its own pixel in the output image.
 
+
 Step 3: Pre-processing parameters for the input images. These parameters are responsible for reducing detrimental effects from image acquisition, such as poor contrast, uneven illumination or noise (For more details, please read the Image Pre-processing subsection in the Materials and Methods Section of the paper). There are four main parameters to be tuned:
 * Input Colour Channel: the color channel over which the analysis is going to be performed.
 * Adjust Intensity: choose whether an intensity adjustment correction shall be performed. You can choose among three different options: auto-contrast operation, global histogram equalization, and adaptive histogram equalization. The auto-contrast and histogram equalisation options are useful when the contrast across the different image regions is homogeneous, otherwise, use
 adaptive histogram equalization.
 * Correct Illumination: choose whether the illumination should be normalized and set the approximate diameter size (in pixels) associated with the circular uneven illumination effect. Note that this parameter is related to the microscope lenses diameter in pixels. The lenses diameter size that we considered for both lymphatic (LV) and blood vessels (BV) was set to 51, and for the acquisition settings of our images, a value in the range 40-60 pixels.
 * Correct Noise: choose whether noise shall be removed from the input images. Options include: BM3D or Wiener Filtering. BM3D is a more robust de-noising method that should be preferred and is the default option for image de-noising. The Wiener filter is a less computationally heavy approach, preferred when results should be obtained faster.
+
 
 Step 4: Tube-Detection parameters. They are responsible for the actual partition of the images into foreground (vessels) and background regions. For more details, refer to the Tube Detection subsection in the Materials and Methods section of the paper. Five main parameters can be tuned here:
 * Detect Finer Tubes: when selected, finer tubes are detected by looking for image regions containing edges.
@@ -25,6 +28,7 @@ pixel size = camera pixel size * binning / (obj. mag. * lens mag. * c-mount)
 * Remove Small Regions: after thresholding, regions whose area is below a given percentage of the total image size, are removed. By default, all regions smaller than 1% of the total image size are removed.
 * Fill Holes: after thresholding, it is possible to fill holes/gaps in the detected vessels. The User has to define the area in pixels of the holes to be filled.
 * Threshold Type: The User can select different Thresholding techniques including, Otsu/Multi- Otsu, Kittler, and Adaptive (CLAHE). The Otsu Thresholding technique is the most conservative Thresholding option. This option is recommended when the images are especially clean and staining is strong. Multi-Otsu is an extension of the Otsu Method, in which additional tubes are detected by considering more pixel classes. In our analysis, we fixed the number of pixel classes/modes to 3, one for the background pixels and the other two for the vessels. Especially when the staining is weak, the third class covers vessel regions that are otherwise not detected. Multi-Otsu is the default option. The Kittler method is sensitive to local noise, however it is able to detect tubes even in weak stained images. Finally, the Adaptive method achieves especially good performance when the images exhibit uneven illumination factors in different regions. For more details and references, please read the Materials & Methods section of the AutoTube manuscript.
+
 
 Step 5: Tube-Analysis parameters. They are used when computing the morphometric properties of the detected vessels. In specific, they are useful for post-processing the detected tubes.
 * Compute Tube Envelope: this option computes the convex-hull over the detected tubes (tube-
