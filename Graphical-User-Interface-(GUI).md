@@ -1,3 +1,5 @@
+[[https://github.com/autotubularity/autotube/blob/master/doc/manual/figs/autotube-gui.png|alt=AutoTube Graphical User Interface]]
+
 In this manual, we describe the necessary steps that the User needs to follow to analyse a set of tube images. In addition, the different parameters of the GUI are explained and suggested values are proposed. We tried to make the AutoTube GUI intuitive and easy to use. In the following, the most important steps for the correct usage of the software are explained. Note that each of the steps are associated with a number in red in **Figure 1**. 
 
 Step 1: Click on the “Select Folder” button to locate the directory containing the (*.TIF, *.JPEG, *.PNG) files of your experiments. You should select the top directory containing the images. After that, click “Enter”. You’ll next see that the list of image filenames gets displayed.
