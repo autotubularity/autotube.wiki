@@ -26,7 +26,11 @@ Another possibility of running AutoTube from Matlab is to use the guide command 
 
 
 4. To validate that AutoTube is running smoothly, you can process one test image. To do so, download the test image named test_image.tif from the following link: https://goo.gl/SdetUu. Store the image locally to your hard drive. Note that also the automatic results from AutoTube are going to be stored in this directory. In the example below, the .tif image was downloaded into the MATLAB directory under Documents.
+[[https://github.com/autotubularity/autotube/blob/master/doc/manual/figs/autotube-validate1.png|alt=Validation Step 1]]
+
 
 5. In the AutoTube GUI click "select folder" (No. 1 in the Figure below) to choose the directory containing the image, in our example /Documents/MATLAB". Next, adjust the "input color channel" to red (No. 2 in Figure) and set the "remove small regions" value to 0.2 (No. 3 in Figure). To run the analysis, click on the button "Analyze" (No. 4 in the Figure below).
+[[https://github.com/autotubularity/autotube/blob/master/doc/manual/figs/autotube-validate1.png|alt=Validation Step 2]]
 
-6. Once the analysis is finished, you will find a new directory named "output" at the same location, where the test image was downloaded. You will find additional subdirectories containing the results from the image processing steps conducted by AutoTube.
+
+6. Once the analysis is finished, you will find a new directory named "output" at the same location, where the test image was downloaded. You will find additional subdirectories containing the results from the image processing steps conducted by AutoTube. [[https://github.com/autotubularity/autotube/blob/master/doc/manual/figs/autotube-validate3.png|alt=Validation Step 3]]
