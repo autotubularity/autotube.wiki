@@ -29,3 +29,4 @@ Another possibility of running AutoTube from Matlab is to use the guide command 
 
 5. In the AutoTube GUI click "select folder" (No. 1 in the Figure below) to choose the directory containing the image, in our example /Documents/MATLAB". Next, adjust the "input color channel" to red (No. 2 in Figure) and set the "remove small regions" value to 0.2 (No. 3 in Figure). To run the analysis, click on the button "Analyze" (No. 4 in the Figure below).
 
+Step 6: Once the analysis is finished, you will find a new directory named "output" at the same location, where the test image was downloaded. You will find additional subdirectories containing the results from the image processing steps conducted by AutoTube.
