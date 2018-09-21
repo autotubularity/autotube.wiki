@@ -1,4 +1,3 @@
-## Running AutoTube from source code
 To allow for AutoTube to be extended or updated we are also providing its [source code](https://github.com/autotubularity/autotube/archive/master.zip), which can also be used to run the software directly from the Matlab Console.
 
 To run AutoTube from the source code, you have to download the [source code](https://github.com/autotubularity/autotube/archive/master.zip) from this repository and store it locally or, otherwise, clone the git repository. After uncompressing/cloning the repository (git clone [https://github.com/autotubularity/autotube.git](https://github.com/autotubularity/autotube.git)), three directories will be extracted:
