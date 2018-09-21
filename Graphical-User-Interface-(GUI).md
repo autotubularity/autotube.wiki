@@ -50,3 +50,5 @@ Step 8: Recompute Skeleton. After having manually corrected the detected tubes, 
 
 Step 9: Statistics. Once the User is satisfied with the detected tubes, the “Statistics” button is clicked to generate a csv file containing the statistics of the morphometric tube properties. The excel file can be found in the “09_statistics” directory that is found in the “output” directory, at the same location, where the images are stored on disk. The name of the file is stats_summary_skelcut{digit1}_branchcut{digit2}.csv
 The variable digit1 corresponds to the value used for defining the minimum-length of valid ramifications (see Step 4). The variable digit2 corresponds to the value of the radius set to average the branching points (see Step 4).
+
+**Note that the csv file will contain the extracted geometrical properties in both pixel and m units. For that purposes, the column names in the csv file will be followed respectively by “(pix)” or “(m)” in their titles to denote the used units.**
