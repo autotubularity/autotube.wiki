@@ -1,4 +1,4 @@
-# Welcome to the autotube wiki!
+# Welcome to the AutoTube wiki!
 
 This wiki will guide you through the set up of AutoTube. AutoTube is a software that allows automatic quantifications of vessel area, width, skeleton length and the number of branching points of vascular networks in tissues and/or in in vitro assays. The description of the software can be found in our paper: _Javier A. Montoya-Zegarra, Erica Russo, Peter Runge, Maria Jadha, Ann-Helen Willrodt, Szymon Stoma, Simon F. Nørrelykke, Michael Detmar, and Cornelia Halin_. _AutoTube: a novel software for the automated morphometric analysis of vascular networks in tissues_ to be published in the _Journal of Angiogenesis_.
 
